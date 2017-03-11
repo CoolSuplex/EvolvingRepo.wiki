@@ -27,3 +27,67 @@ Rebasing is the process by which you take commits from a remote branch (branch o
 
 ## Don't push to an upstream master!
 An upstream master is the branch on the remote github repository that holds the latest bug-free code that has been tested vigorously. This upstream branch is never modified by anyone directly because code that goes in this branch needs to be tested. Changes to this branch are done from the QA branch.
+
+
+PUSH = FETCH + MERGE
+
+
+git remote -v
+
+Shows the Log -> 
+git log
+
+Updates my local Clone with Upstream -> 
+git pull upstream master
+
+Update my Github Fork Repo with Local -> 
+git push origin master
+
+git commit -am 'message'
+
+
+Making your own Alias ->
+git config --global alias .st status
+git config --global alias .rm remote
+
+
+Renaming a Branch ->
+git branch -m new_branch_name
+
+Making a branck ->
+git branch <branchName>
+
+See your current branch ->
+git branch
+
+Switching to different branch ->
+git checkout <branchName>
+
+Pushing it to your Fork ->
+git push origin <branchName>
+
+Getting your changes from branch ->
+git pull origin <branchName>
+
+Deleting a branch ->
+git branch -d branchName
+
+REBASE/ reset
+**************
+git reset --soft HEAD~2
+git commit -m ""
+git push origin +master 
+
+
+to check the difference in staged file
+***************************************
+git diff --cached
+
+
+"undo" the git add that was done for that file
+***********************************************
+git reset HEAD <file>
+
+GIT cool features:
+*******************
+Githook  & commitizen 
