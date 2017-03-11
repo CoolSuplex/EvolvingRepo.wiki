@@ -72,22 +72,18 @@ git pull origin <branchName>
 Deleting a branch ->
 git branch -d branchName
 
-REBASE/ reset
-**************
+REBASE/ reset ->
 git reset --soft HEAD~2
 git commit -m ""
 git push origin +master 
 
 
-to check the difference in staged file
-***************************************
+To check the difference in staged file->
 git diff --cached
 
 
-"undo" the git add that was done for that file
-***********************************************
+"undo" the git add that was done for that file ->
 git reset HEAD <file>
 
-GIT cool features:
-*******************
+GIT cool features ->
 Githook  & commitizen 
